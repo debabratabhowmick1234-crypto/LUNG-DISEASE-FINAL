@@ -2,6 +2,8 @@
 
 A portfolio project that uses ResNet-18 to classify a chest X-ray as Normal, Pneumonia, or Tuberculosis. The Streamlit demo runs a bundled public radiograph through the model and can show a Grad-CAM overlay. A FastAPI service exposes the same inference pipeline.
 
+[Open the live Streamlit demo](https://chest-xray-portfolio-demo.streamlit.app/)
+
 **Educational use only.** Use public or de-identified examples. A prediction is a model output and should never be used to make a medical decision.
 
 ![Streamlit demo showing class scores, the source radiograph, and the Grad-CAM overlay](docs/demo.png)

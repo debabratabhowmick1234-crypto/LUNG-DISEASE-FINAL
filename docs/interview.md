@@ -8,7 +8,7 @@ Then name the parts you personally built, tested, or changed. Keep those separat
 
 ## Three-minute demo
 
-1. Open the Streamlit demo. Point out the three scores and how the top model label differs from the source description of the image.
+1. Open the [live Streamlit demo](https://chest-xray-portfolio-demo.streamlit.app/). Point out the three scores and how the top model label differs from the source description of the image.
 2. Toggle Grad-CAM. Explain that it uses gradients flowing into the last residual block to highlight regions that influence the selected class.
 3. Open the API docs or run the README’s curl example and show that the service returns the same label and scores.
 4. Open the notebook’s classification report. Explain why 86% overall accuracy can hide 60% recall for Normal.
