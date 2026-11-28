@@ -21,6 +21,7 @@ This project runs a chest radiograph through ResNet-18 and returns three model s
 - [Repository map](#repository-map)
 - [Tests and deployment](#tests-and-deployment)
 - [Troubleshooting](#troubleshooting)
+- [License](#license)
 - [Credits](#credits)
 
 ## Try the live demo
@@ -309,8 +310,12 @@ The public demo is on **Streamlit Community Cloud** and deploys from the `portfo
 | `POST /predict` returns `415`. | Add the correct `Content-Type` header and pass the image file with `--data-binary`. |
 | The local address is in use. | Add `--server.port 8502` to the Streamlit command or `--port 8001` to the Uvicorn command, then update the corresponding URLs. |
 
+## License
+
+The repository’s original source code and written documentation are available under the [MIT License](LICENSE).
+
+The MIT grant excludes the trained model checkpoint, training data, radiographs, and other third-party assets. The bundled demo radiograph has a separate CC0 dedication. Licensing for the checkpoint, original training data, and other sample radiographs is undocumented here.
+
 ## Credits
 
 The bundled sample is [Normal posteroanterior chest radiograph, by Mikael Häggström](https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg), released under CC0 1.0. The copy used by the demo was re-encoded without metadata.
-
-The sample’s CC0 dedication applies to that image. The repository currently has no root license file, and the original training dataset’s licensing is undocumented.
